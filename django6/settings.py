@@ -13,7 +13,7 @@ SECRET_KEY = 'django-insecure-7uv7gg$d#uuq4p$ode@zkxj423pt-d^tkg$n1ti7w-=)f+gq(9
 # SECURITY WARNING: don't run with debug turned on in production!
 DEBUG = True
 
-ALLOWED_HOSTS = []
+ALLOWED_HOSTS = ['azamatovariet10.pythonanywhere.com']
 
 
 # Application definition
@@ -109,4 +109,4 @@ STATICFILES_DIRS = [
     BASE_DIR / 'static'
 ]
 
-# STATIC_ROOT = BASE_DIR / 'static'
+STATIC_ROOT = BASE_DIR / 'staticfiles'
